@@ -1,0 +1,14 @@
+# Ignore the .terraform directory (plugins)
+.terraform/
+.terraform.lock.hcl
+
+# Ignore sensitive variables
+terraform.tfvars
+
+# Ignore active state files.
+*.tfstate
+*.tfstate.backup
+
+# Ignore SSH keys
+*.pem
+id_rsa

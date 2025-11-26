@@ -1,0 +1,3 @@
+region = "us-east-1"
+my_ip  = "0.0.0.0/0"
+key_name = "techcorp-key"
